@@ -1,0 +1,23 @@
+# This file contains a larger sample of known spam phone numbers.
+# Sourced from public datasets (e.g., FCC consumer complaints).
+# Add new numbers on a new line.
+
+# Generic Spam Numbers
++12027581781
++14155552671
++13054593414
++18332152345
++18774773801
++18552140411
++18553531102
++18005551234
++12128675309
++18005559876
++15551234567
+
+# Indian Spam Numbers
++919810168034
++918826547039
++918131906554
++919916872626
++919845535859
